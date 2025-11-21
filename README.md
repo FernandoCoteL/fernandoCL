@@ -1,28 +1,27 @@
-# 👋 Hola, soy Fernando
+# 👋 Hola, soy Fernando / Hi, I’m Fernando
 
-Soy **Software Engineer** desde México. Me dedico a desarrollar y construir soluciones que nos ayuden a hacer las cosas de manera más ágil y eficiente. Me apasiona el conocimiento, y cada momento libre lo uso para aprender algo nuevo.
-
----
-
-## 🧑‍💻 Skills
-
-- **Lenguajes**: Java, Python
-- **Bases de datos**: SQL
-- **Frameworks**: Spring Boot, Hibernate
-- **Herramientas**: Maven, Postman, Jira, Confluence, Eclipse, IntelliJ IDEA
-- **Actualmente en aprendizaje:** Swift, Angular, Kotlin  
+Soy **Software Engineer** desde México. Me especializo en desarrollar soluciones que nos permitan trabajar de manera más ágil y eficiente. Me apasiona el conocimiento, y en mis momentos libres me dedico a aprender nuevas tecnologías.
 
 ---
 
-## 🚀 About me
+## 🧑‍💻 Habilidades / Skills
 
-Actualmente trabajo en sistemas legacy en el sector bancario: me encargo de implementar actualizaciones y migraciones hacia tecnologías modernas para mantenerlos relevantes y eficientes.
-Continuo estudiando para mantenerme en tendencia, cursando Master en Inteligencia Artificial.
+- **Lenguajes / Languages**: Java, Python  
+- **Bases de datos / Databases**: SQL  
+- **Frameworks**: Spring Boot, Hibernate  
+- **Herramientas / Tools**: Maven, Postman, Jira, Confluence, Eclipse, IntelliJ IDEA  
+- **Actualmente aprendiendo / Currently learning**: Swift, Angular, Kotlin  
 
 ---
 
-## 🌟 Fun facts
+## 🚀 Sobre mí / About me
 
-- Amante de los videojuegos  
-- Fan del anime  
-- Hobbies: jugar en PS5, Instagram, conducir  
+Actualmente trabajo en sistemas legacy en el sector bancario, donde implemento actualizaciones y migraciones a tecnologías modernas para hacerlos más eficientes y sostenibles. Además, estoy cursando un **máster en Inteligencia Artificial** para reforzar mis habilidades en IA y análisis de datos.
+
+---
+
+## 🌟 Datos curiosos / Fun facts
+
+- Amante de los videojuegos / Video games lover  
+- Fan del anime / Anime fan  
+- Hobbies: jugar en PS5, usar Instagram, conducir / Hobbies: PS5 gaming, Instagram, driving  
