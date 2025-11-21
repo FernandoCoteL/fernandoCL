@@ -1,30 +1,27 @@
+# 👋 Hola, soy Fernando
 
-# Hola! 👋🏼
+Soy **Software Engineer** desde México. Me dedico a desarrollar y construir soluciones que nos ayuden a hacer las cosas de manera más ágil y eficiente. Me apasiona el conocimiento, y cada momento libre lo uso para aprender algo nuevo.
 
-Soy Fernando, Software Engineer desde México. 
+---
 
-Desarrollo y construyo cualquier cosa que nos permita hacer algo de forma más agil.
+## 🧑‍💻 Habilidades
 
-Me apasiona el conocimiento y uso cada oportunidad de tiempo libre para investigar algo nuevo.
+- **Lenguajes**: Java, Python
+- **Bases de datos**: SQL
+- **Frameworks**: Spring Boot, Hibernate
+- **Herramientas**: Maven, Postman, Jira, Confluence, Eclipse, IntelliJ IDEA
+- **Actualmente en aprendizaje:** Swift, Angular, Kotlin  
 
+---
 
+## 🚀 Sobre mí
 
-# Habilidades 🧑‍💻
+Actualmente trabajo en sistemas legacy en el sector bancario: me encargo de implementar actualizaciones y migraciones hacia tecnologías modernas para mantenerlos relevantes y eficientes.
 
-✅ Java                                           
+---
 
-✅ SQL
+## 🌟 Datos curiosos
 
-✅ Framework Spring Boot
-
-✅ Python
-
-✅ Maven
-
-
-## Datos curiosos
-🌟 Me gustan los videojuegos
-
-🌟 Me gustan los animes 
-
-🌟 Hobbies: Ps5, instagram, conducir en auto
+- Amante de los videojuegos  
+- Fan del anime  
+- Hobbies: jugar en PS5, Instagram, conducir  
