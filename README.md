@@ -17,6 +17,7 @@ Soy **Software Engineer** desde México. Me dedico a desarrollar y construir sol
 ## 🚀 Sobre mí
 
 Actualmente trabajo en sistemas legacy en el sector bancario: me encargo de implementar actualizaciones y migraciones hacia tecnologías modernas para mantenerlos relevantes y eficientes.
+Continuo estudiando para mantenerme en tendencia, cursando Master en Inteligencia Artificial.
 
 ---
 
